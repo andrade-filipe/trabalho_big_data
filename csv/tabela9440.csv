@@ -1,0 +1,32 @@
+﻿"Tabela 9440 - Pessoas de 14 anos ou mais de idade ocupadas na semana de referência, exclusive os empregados no setor público e militares, por grupamento ocupacional no trabalho principal e trabalho por meio de plataforma digital de serviço no trabalho principal - Estatísticas experimentais - Ranking ascendente"
+"Variável - Pessoas de 14 anos ou mais de idade ocupadas na semana de referência, exclusive os empregados no setor público e militares (Mil pessoas)"
+"Nível";"Cód.";"";"#";"Trabalho por meio de plataforma digital de serviço no trabalho principal";"Ano x Grupamento ocupacional no trabalho principal - PNADC"
+"Nível";"Cód.";"";"#";"Trabalho por meio de plataforma digital de serviço no trabalho principal";"2022";;;;;;;;;;"2024"
+"Nível";"Cód.";"";"#";"Trabalho por meio de plataforma digital de serviço no trabalho principal";"Total";"Diretores e gerentes";"Profissionais das ciências e intelectuais";"Técnicos e profissionais de nível médio";"Trabalhadores de apoio administrativo";"Trabalhadores dos serviços, vendedores dos comércios e mercados";"Trabalhadores qualificados da agropecuária, florestais, da caça e da pesca";"Trabalhadores qualificados, operários e artesões da construção, das artes mecânicas e outros ofícios";"Operadores de instalações e máquinas e montadores";"Ocupações elementares";"Total";"Diretores e gerentes";"Profissionais das ciências e intelectuais";"Técnicos e profissionais de nível médio";"Trabalhadores de apoio administrativo";"Trabalhadores dos serviços, vendedores dos comércios e mercados";"Trabalhadores qualificados da agropecuária, florestais, da caça e da pesca";"Trabalhadores qualificados, operários e artesões da construção, das artes mecânicas e outros ofícios";"Operadores de instalações e máquinas e montadores";"Ocupações elementares"
+"BR";"1";"Brasil";"1";"Sim";"1319";"29";"47";"26";"11";"155";"1";"54";"951";"46";"1654";"33";"83";"38";"7";"212";"1";"60";"1192";"28"
+"BR";"1";"Brasil";"2";"Não";"84289";"2892";"7783";"5912";"6411";"20497";"5333";"12875";"7592";"14984";"86859";"3090";"8254";"6500";"6813";"20830";"4985";"13181";"7848";"15353"
+"BR";"1";"Brasil";"3";"Total";"85608";"2921";"7829";"5938";"6422";"20652";"5334";"12928";"8543";"15030";"88512";"3123";"8337";"6538";"6821";"21042";"4986";"13241";"9040";"15381"
+"Fonte: IBGE - Pesquisa Nacional por Amostra de Domicílios Contínua Anual, 2022 (4º trimestre), a partir de 2024 (3º trimestre)."
+
+"Notas"
+"Essa tabela contém estatísticas classificadas como experimentais e devem ser usadas com cautela, pois são estatísticas novas que ainda estão em fase de teste e sob avaliação. Elas são desenvolvidas e publicadas visando envolver os usuários e partes interessadas para avaliação de sua relevância e qualidade.
+Os conceitos utilizados nessa tabela podem ser consultados na Nota Técnica 04/2025 da PNAD Contínua.
+A categoria Total para “Grupamento ocupacional no trabalho principal” inclui ocupações mal definidas.
+A partir de 2025, as estimativas deste tema passaram a ser divulgadas com base na nova ponderação da pesquisa, conforme a Nota Técnica 02/2025. Consequentemente, a série histórica dos indicadores foi atualizada."
+""
+"Legenda"
+"Símbolo";"Significado"
+"-";"Zero absoluto, não resultante de um cálculo ou arredondamento.
+Ex: Em determinado município não existem pessoas de 14 anos de idade sem instrução."
+"0";"Zero resultante de um cálculo ou arredondamento.
+Ex: A inflação do feijão em determinada Região Metropolitana foi 0.
+Determinado município produziu 400 kg de sementes de girassol e os dados da tabela são expressos em toneladas."
+"X";"Valor inibido para não identificar o informante.
+Ex: Determinado município só possui uma empresa produtora de cimento, logo o valor de sua produção deve ser inibido."
+"..";"Valor não se aplica.
+Ex: Não se pode obter o total da produção agrícola em determinado município quando os produtos agrícolas são contabilizados com unidades de medida distintas."
+"...";"Valor não disponível.
+Ex: A produção de feijão em determinado município não foi pesquisada ou determinado município não existia no ano da pesquisa."
+"A a Z
+(exceto X)";"Significa uma faixa de valores. Varia em função da tabela (se for o caso).
+Ex: O nível de precisão da produção estimada de combustíveis está na faixa A (95 a 100%)"

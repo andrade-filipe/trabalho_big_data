@@ -1,0 +1,30 @@
+﻿"Tabela 9484 - Percentual de pessoas de 14 anos ou mais de idade ocupadas na semana de referência, exclusive os empregados no setor público e militares, que trabalharam por meio de plataformas de serviços, por grupamento de atividade no trabalho principal - Estatísticas experimentais"
+"Variável - Percentual de pessoas de 14 anos ou mais de idade ocupadas na semana de referência, exclusive os empregados no setor público e militares, que trabalharam por meio de plataformas de serviços (%)"
+"Nível";"Cód.";"";"Ano x Grupamento de atividade no trabalho principal"
+"Nível";"Cód.";"";"2022";;;;;;;;;;;"2024"
+"Nível";"Cód.";"";"Total";"Agricultura, pecuária, produção florestal, pesca e aquicultura";"Indústria geral";"Construção";"Comércio, reparação de veículos automotores e motocicletas";"Transporte, armazenagem e correio";"Alojamento e alimentação";"Informação, comunicação e atividades financeiras, imobiliárias, profissionais e administrativas";"Administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais";"Outros serviços";"Serviços domésticos";"Total";"Agricultura, pecuária, produção florestal, pesca e aquicultura";"Indústria geral";"Construção";"Comércio, reparação de veículos automotores e motocicletas";"Transporte, armazenagem e correio";"Alojamento e alimentação";"Informação, comunicação e atividades financeiras, imobiliárias, profissionais e administrativas";"Administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais";"Outros serviços";"Serviços domésticos"
+"BR";"1";"Brasil";"1,5";"0,0";"0,1";"0,2";"0,4";"19,1";"2,9";"0,4";"0,3";"0,4";"0,2";"1,9";"0,0";"0,2";"0,3";"0,5";"22,1";"3,0";"0,6";"0,5";"0,7";"0,1"
+"Fonte: IBGE - Pesquisa Nacional por Amostra de Domicílios Contínua Anual, 2022 (4º trimestre), a partir de 2024 (3º trimestre)."
+
+"Notas"
+"Essa tabela contém estatísticas classificadas como experimentais e devem ser usadas com cautela, pois são estatísticas novas que ainda estão em fase de teste e sob avaliação. Elas são desenvolvidas e publicadas visando envolver os usuários e partes interessadas para avaliação de sua relevância e qualidade.
+Os conceitos utilizados nessa tabela podem ser consultados na Nota Técnica 04/2025 da PNAD Contínua.
+A categoria Total para “Grupamento de atividade no trabalho principal” inclui atividades mal definidas.
+A partir de 2025, as estimativas deste tema passaram a ser divulgadas com base na nova ponderação da pesquisa, conforme a Nota Técnica 02/2025. Consequentemente, a série histórica dos indicadores foi atualizada."
+""
+"Legenda"
+"Símbolo";"Significado"
+"-";"Zero absoluto, não resultante de um cálculo ou arredondamento.
+Ex: Em determinado município não existem pessoas de 14 anos de idade sem instrução."
+"0";"Zero resultante de um cálculo ou arredondamento.
+Ex: A inflação do feijão em determinada Região Metropolitana foi 0.
+Determinado município produziu 400 kg de sementes de girassol e os dados da tabela são expressos em toneladas."
+"X";"Valor inibido para não identificar o informante.
+Ex: Determinado município só possui uma empresa produtora de cimento, logo o valor de sua produção deve ser inibido."
+"..";"Valor não se aplica.
+Ex: Não se pode obter o total da produção agrícola em determinado município quando os produtos agrícolas são contabilizados com unidades de medida distintas."
+"...";"Valor não disponível.
+Ex: A produção de feijão em determinado município não foi pesquisada ou determinado município não existia no ano da pesquisa."
+"A a Z
+(exceto X)";"Significa uma faixa de valores. Varia em função da tabela (se for o caso).
+Ex: O nível de precisão da produção estimada de combustíveis está na faixa A (95 a 100%)"

@@ -1,0 +1,37 @@
+﻿"Tabela 9429 - Pessoas de 14 anos ou mais de idade ocupadas na semana de referência, exclusive os empregados no setor público e militares, que trabalharam por meio de plataformas de serviços, por tipo de dependência em relação à plataforma, existência de dependência e tipo de plataforma de serviço utilizada no trabalho principal - Estatísticas experimentais"
+"Variável - Pessoas de 14 anos ou mais de idade ocupadas na semana de referência, exclusive os empregados no setor público e militares, que trabalharam por meio de plataformas de serviços (Mil pessoas)"
+"Nível";"Cód.";"";"Tipo de plataforma de serviço utilizada no trabalho principal";"Ano x Tipo de dependência em relação à plataforma x Existência de dependência"
+"Nível";"Cód.";"";"Tipo de plataforma de serviço utilizada no trabalho principal";"2022";;;;;;;;;;;;"2024"
+"Nível";"Cód.";"";"Tipo de plataforma de serviço utilizada no trabalho principal";"Valor a ser recebido por cada tarefa realizada ou trabalho entregue";;;"Clientes a serem atendidos";;;"Prazo para realização da tarefa ou atividade";;;"Forma de recebimento do pagamento";;;"Valor a ser recebido por cada tarefa realizada ou trabalho entregue";;;"Clientes a serem atendidos";;;"Prazo para realização da tarefa ou atividade";;;"Forma de recebimento do pagamento"
+"Nível";"Cód.";"";"Tipo de plataforma de serviço utilizada no trabalho principal";"Total";"Sim";"Não";"Total";"Sim";"Não";"Total";"Sim";"Não";"Total";"Sim";"Não";"Total";"Sim";"Não";"Total";"Sim";"Não";"Total";"Sim";"Não";"Total";"Sim";"Não"
+"BR";"1";"Brasil";"Aplicativo de táxi";"67";"53";"13";"67";"52";"14";"67";"42";"23";"67";"48";"18";"84";"67";"11";"84";"59";"20";"84";"36";"39";"84";"53";"24"
+"BR";"1";"Brasil";"Aplicativo de transporte particular de passageiros (exclusive aplicativo de táxi)";"526";"512";"13";"526";"457";"60";"526";"355";"158";"526";"436";"81";"699";"637";"27";"699";"536";"116";"699";"383";"249";"699";"479";"163"
+"BR";"1";"Brasil";"Aplicativo de entrega - Entregadores";"181";"161";"20";"181";"160";"21";"181";"154";"24";"181";"161";"16";"208";"169";"19";"208";"153";"34";"208";"147";"37";"208";"160";"24"
+"BR";"1";"Brasil";"Aplicativo de entrega - Outras ocupações";"203";"85";"118";"203";"118";"84";"203";"97";"104";"203";"122";"78";"205";"93";"97";"205";"111";"80";"205";"109";"82";"205";"129";"63"
+"BR";"1";"Brasil";"Aplicativo de prestação de serviços gerais ou profissionais";"167";"54";"114";"167";"60";"106";"167";"47";"119";"167";"48";"117";"266";"99";"141";"266";"113";"134";"266";"75";"167";"266";"108";"133"
+"Fonte: IBGE - Pesquisa Nacional por Amostra de Domicílios Contínua Anual, 2022 (4º trimestre), a partir de 2024 (3º trimestre)."
+
+"Notas"
+"Essa tabela contém estatísticas classificadas como experimentais e devem ser usadas com cautela, pois são estatísticas novas que ainda estão em fase de teste e sob avaliação. Elas são desenvolvidas e publicadas visando envolver os usuários e partes interessadas para avaliação de sua relevância e qualidade.
+Os conceitos utilizados nessa tabela podem ser consultados na Nota Técnica 04/2025 da PNAD Contínua.
+A categoria Total para ""Existência de dependência"" inclui as pessoas que não sabiam se havia dependência em relação à plataforma de serviço.
+A classificação ""Tipo de plataforma de serviço utilizada no trabalho principal"" considera as pessoas que utilizaram somente um tipo de plataforma.
+A categoria Aplicativo de entrega - Entregadores para ""Tipo de plataforma de serviço utilizada no trabalho principal"" abrange apenas os trabalhadores plataformizados em aplicativos de entrega que exercem ocupações compatíveis com a função de entregador, incluindo os condutores de motocicletas, de automóveis e de caminhões, condutores de veículos acionados a pedal ou a braços, condutores de veículos de tração animal, carregadores e entregadores de encomendas.
+A partir de 2025, as estimativas deste tema passaram a ser divulgadas com base na nova ponderação da pesquisa, conforme a Nota Técnica 02/2025. Consequentemente, a série histórica dos indicadores foi atualizada."
+""
+"Legenda"
+"Símbolo";"Significado"
+"-";"Zero absoluto, não resultante de um cálculo ou arredondamento.
+Ex: Em determinado município não existem pessoas de 14 anos de idade sem instrução."
+"0";"Zero resultante de um cálculo ou arredondamento.
+Ex: A inflação do feijão em determinada Região Metropolitana foi 0.
+Determinado município produziu 400 kg de sementes de girassol e os dados da tabela são expressos em toneladas."
+"X";"Valor inibido para não identificar o informante.
+Ex: Determinado município só possui uma empresa produtora de cimento, logo o valor de sua produção deve ser inibido."
+"..";"Valor não se aplica.
+Ex: Não se pode obter o total da produção agrícola em determinado município quando os produtos agrícolas são contabilizados com unidades de medida distintas."
+"...";"Valor não disponível.
+Ex: A produção de feijão em determinado município não foi pesquisada ou determinado município não existia no ano da pesquisa."
+"A a Z
+(exceto X)";"Significa uma faixa de valores. Varia em função da tabela (se for o caso).
+Ex: O nível de precisão da produção estimada de combustíveis está na faixa A (95 a 100%)"
